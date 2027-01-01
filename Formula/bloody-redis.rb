@@ -1,8 +1,8 @@
 class BloodyRedis < Formula
   desc "Redis 7.0.0 server rewritten in Blood: all 240 commands, same RDB/AOF"
   homepage "https://codesankarx.github.io/bloody-redis/"
-  url "https://github.com/CodeSankarX/bloody-redis/archive/refs/tags/v1.2.tar.gz"
-  sha256 "64d34a377ffc6b0cc352069fe3a2d5d2c7b650a8aa332cc854f6a7e362b3cbb0"
+  url "https://github.com/CodeSankarX/bloody-redis/archive/refs/tags/v1.2.1.tar.gz"
+  sha256 "c153947ee8db156c46e145f6300eae6e22db2338da831501acf3647d63deef84"
   license "MIT"
   head "https://github.com/CodeSankarX/bloody-redis.git", branch: "main"
 
